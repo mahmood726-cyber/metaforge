@@ -1,0 +1,13 @@
+{
+  "type": "pairwise",
+  "measure": "OR",
+  "title": "Finerenone vs placebo for cardiorenal events",
+  "intervention": "Finerenone",
+  "comparator": "Placebo",
+  "outcome": "CV death or HF hospitalisation",
+  "studies": [
+    { "name": "FIDELIO-DKD", "nct": "NCT02540993", "year": 2020, "tE": 367, "tN": 2833, "cE": 420, "cN": 2841 },
+    { "name": "FIGARO-DKD",  "nct": "NCT02545049", "year": 2021, "tE": 458, "tN": 3686, "cE": 519, "cN": 3666 },
+    { "name": "FINEARTS-HF", "nct": "NCT04435626", "year": 2024, "tE": 624, "tN": 3003, "cE": 719, "cN": 2998 }
+  ]
+}

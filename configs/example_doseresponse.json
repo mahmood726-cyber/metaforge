@@ -1,0 +1,23 @@
+{
+  "type": "doseresponse",
+  "measure": "RR",
+  "title": "Dose-response: daily intake and disease risk",
+  "outcome": "Disease incidence",
+  "dose_unit": "g/day",
+  "dose_label": "Intake (g/day above reference)",
+  "studies": [
+    { "name": "Cohort A", "doses": [
+        {"dose": 0, "e": 40, "n": 1000},
+        {"dose": 5, "e": 55, "n": 1000},
+        {"dose": 10, "e": 78, "n": 1000},
+        {"dose": 20, "e": 120, "n": 1000} ] },
+    { "name": "Cohort B", "doses": [
+        {"dose": 0, "e": 35, "n": 900},
+        {"dose": 8, "e": 60, "n": 900},
+        {"dose": 16, "e": 95, "n": 900} ] },
+    { "name": "Cohort C", "doses": [
+        {"dose": 0, "e": 50, "n": 1200},
+        {"dose": 10, "e": 85, "n": 1200},
+        {"dose": 25, "e": 160, "n": 1200} ] }
+  ]
+}

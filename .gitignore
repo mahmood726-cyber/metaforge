@@ -1,0 +1,15 @@
+# Built reports are regenerable
+output/*.html
+
+# Python
+__pycache__/
+*.pyc
+
+# Dev/scratch
+_*.py
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

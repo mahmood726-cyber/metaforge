@@ -1,0 +1,13 @@
+{
+  "type": "proportion",
+  "method": "DAS",
+  "title": "Pooled prevalence of treatment response",
+  "outcome": "Proportion achieving clinical response",
+  "studies": [
+    { "name": "Study A", "e": 42, "n": 120 },
+    { "name": "Study B", "e": 55, "n": 140 },
+    { "name": "Study C", "e": 30, "n": 95 },
+    { "name": "Study D", "e": 61, "n": 160 },
+    { "name": "Study E", "e": 18, "n": 70 }
+  ]
+}

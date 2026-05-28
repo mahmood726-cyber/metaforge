@@ -1,0 +1,16 @@
+{
+  "type": "nma",
+  "measure": "OR",
+  "title": "Network meta-analysis of four treatments for recurrent events",
+  "reference": "Placebo",
+  "smaller_better": true,
+  "outcome": "Recurrent event (lower is better)",
+  "studies": [
+    { "name": "T1", "arms": [ {"t": "Placebo", "e": 120, "n": 500}, {"t": "DrugA", "e": 90, "n": 500} ] },
+    { "name": "T2", "arms": [ {"t": "Placebo", "e": 110, "n": 480}, {"t": "DrugB", "e": 70, "n": 470} ] },
+    { "name": "T3", "arms": [ {"t": "DrugA", "e": 85, "n": 460}, {"t": "DrugB", "e": 72, "n": 455} ] },
+    { "name": "T4", "arms": [ {"t": "Placebo", "e": 130, "n": 520}, {"t": "DrugC", "e": 60, "n": 510} ] },
+    { "name": "T5", "arms": [ {"t": "DrugA", "e": 88, "n": 500}, {"t": "DrugC", "e": 64, "n": 500} ] },
+    { "name": "T6 (3-arm)", "arms": [ {"t": "Placebo", "e": 100, "n": 400}, {"t": "DrugB", "e": 66, "n": 400}, {"t": "DrugC", "e": 55, "n": 400} ] }
+  ]
+}
